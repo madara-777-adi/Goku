@@ -1,0 +1,417 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap");
+
+/* 1. GLOBAL VARIABLES MUST BE AT THE TOP FOR HEADINGS TO USE THEM */
+:root {
+  --main-color: #11a9f5;
+  --primary-color: #a62ef6;
+}
+
+/* 2. RESETS & GLOBAL BODY */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000000;
+  overflow-x: hidden;
+}
+
+/* 3. REUSABLE HEADINGS & TYPOGRAPHY */
+.main-heading,
+.primary-headings,
+.Logo {
+  font-family: "Archivo Black", sans-serif;
+  color: white;
+  -webkit-text-stroke: 1.5px var(--main-color);
+  text-shadow:
+    0 0 15px var(--main-color),
+    0 0 30px var(--main-color);
+}
+
+/* Utility Button */
+button {
+  padding: 10px 30px;
+  background-color: var(--main-color);
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Nav start */
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: #11a9f5;
+  font-family: sans-serif;
+  padding-top: 15px;
+}
+
+li {
+  display: inline;
+  list-style: none;
+}
+
+li a {
+  color: #11a9f5;
+  text-decoration: none;
+  margin-left: 30px;
+  padding-bottom: 3px;
+}
+li a:hover {
+  border-bottom: 2px solid var(--main-color);
+}
+/* nav end */
+
+/* header Start */
+.header {
+  background: url(./images/goku-fusion-attack-dragon-ball-z-anime-series-black-8000x4961-1920.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  font-family: "Archivo Black", sans-serif;
+  font-weight: normal;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #11a9f5;
+  text-align: center;
+  position: relative;
+}
+
+.main-heading {
+  position: absolute;
+  top: 5rem;
+  font-size: 5rem;
+  word-spacing: 10px;
+}
+
+.primary-headings {
+  position: absolute;
+  bottom: 4rem;
+  font-size: 4rem;
+  word-spacing: 10px;
+  margin-bottom: -40px;
+}
+
+.main-btn {
+  position: absolute;
+  bottom: 2rem;
+  padding: 10px 30px;
+  margin-top: 20px;
+  background: var(--main-color);
+  border: none;
+  transform: translateY(60px);
+}
+
+/* Our Story Section */
+#our-story {
+  margin-top: 15%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  text-shadow:
+    0 0 15px var(--main-color),
+    0 0 30px var(--main-color);
+}
+
+#our-story p {
+  text-shadow: none;
+}
+
+.img {
+  width: 500px;
+  height: 500px;
+  background: url(./images/goku-black-and-3840x2160-20871.png);
+  background-position: center;
+  background-size: cover;
+}
+
+.title-style {
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 4rem;
+  color: #11a9f5;
+  transform: translateX(-100px);
+}
+
+.line {
+  width: 100px;
+  height: 2px;
+  background: #fff;
+  transform: translateX(-120px);
+}
+
+.section-content p {
+  max-width: 500px;
+  color: #11a9f5;
+  font-family: sans-serif;
+  line-height: 20px;
+  margin: 20px 0;
+}
+
+/* Coffee Section */
+.coffee-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 10rem;
+}
+
+.content-section p {
+  max-width: 500px;
+  color: #11a9f5;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 20px;
+  margin: 20px 0;
+}
+
+.img-2 {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+}
+
+.title-two {
+  font-size: 3rem;
+  color: #11a9f5;
+  font-family: "Archivo Black", sans-serif;
+  text-shadow:
+    0 0 15px var(--main-color),
+    0 0 30px var(--main-color);
+}
+
+.content-section {
+  min-width: 500px;
+  margin-top: 20px;
+  font-family: sans-serif;
+}
+
+/* Attacks Section Layout */
+.Attacks {
+  margin-top: 5rem;
+}
+
+.title-three {
+  font-size: 4rem;
+  margin-left: 10rem;
+  margin-top: 10rem;
+  margin-bottom: 10rem;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 20px;
+}
+
+/* Badge Cards (With space allocated on top for the overflow image) */
+.card {
+  border: 2px solid var(--main-color);
+  padding: 20px;
+  height: 400px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+  position: relative;
+  margin-bottom: 6rem; /* Extra bottom spacing to make room for rows wrapping */
+  background: #141213;
+}
+
+.card-img {
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  top: -60px;
+  border-radius: 50%; /* Makes your round badge images look fantastic */
+  border: 2px solid var(--main-color);
+  box-shadow: 0 0 15px var(--main-color);
+}
+
+.img-one {
+  background: url(./images/1.png);
+  background-position: center;
+  background-size: cover;
+}
+.img-two {
+  background: url(./images/2.png);
+  background-position: center;
+  background-size: cover;
+}
+.img-three {
+  background: url(./images/3.png);
+  background-position: center;
+  background-size: cover;
+}
+.img-four {
+  background: url(./images/4.png);
+  background-position: center;
+  background-size: cover;
+}
+
+.card-title {
+  color: #11a9f5;
+  font-family: "Archivo Black", sans-serif;
+  text-align: center;
+  margin-top: 70px; /* Pushes text below your floating bubble image */
+}
+
+.card-title h1 {
+  font-size: 1.4rem;
+}
+
+/* Target elements container safely */
+.items {
+  color: #fff;
+  margin: 20px 0;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  text-align: center;
+}
+
+.items p {
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* --- Footer Styling --- */
+footer {
+  padding: 5rem 5% 2rem 5%; /* Replaced fixed height with padding for safety */
+  display: flex;
+  flex-direction: column; /* Stacks the columns area vertically on top of the copyright line */
+  align-items: center;
+  gap: 3rem;
+  color: #11a9f5;
+  font-family: sans-serif;
+  background: #0a0a0b; /* Slightly lighter than pitch black to define the section */
+}
+
+/* Container to house the 3 layout columns side-by-side */
+footer .columns-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 1200px;
+  gap: 30px;
+}
+
+footer .container {
+  flex: 1;
+  min-width: 250px;
+  max-width: 350px;
+  text-align: center;
+}
+
+/* Headings inside the footer columns */
+.heading-info {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 1.2rem;
+  color: white;
+}
+
+.heading-info span {
+  color: var(--main-color);
+  text-shadow: 0 0 10px var(--main-color);
+}
+
+footer .container p {
+  color: #a0aec0; /* Soft gray for readability */
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Divider Lines */
+hr,
+.hr-two {
+  width: 100%;
+  max-width: 1200px;
+  border: none;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--main-color),
+    transparent
+  );
+  margin: 1rem 0;
+}
+
+/* Copyright Row styling */
+.para {
+  font-size: 0.9rem;
+  color: #718096;
+  text-align: center;
+}
+
+.para span {
+  color: var(--main-color);
+  font-weight: bold;
+}
+
+/* project end */
+
+/* project responsiveness */
+@media only screen and (max-width: 768px) {
+  .main-heading,
+  .primary-headings {
+    font-size: 2.5rem;
+  }
+  #our-story {
+    text-align: center;
+  }
+  #our-story .title {
+    transform: translateX(50px);
+  }
+  #our-story .line {
+    display: none;
+  }
+  .content-section {
+    text-align: center;
+  }
+  #our-story .img-container .img {
+    width: 70%;
+    text-align: center;
+    margin: 0 auto;
+  }
+  .coffee-container .img-container{
+    margin-top: 5rem;
+    width: 50%;
+  }
+  .title{
+    margin: 0 auto;
+  }
+  .title-two{
+    margin: 0 auto;
+  }
+  .title-three{
+    display: none;
+  }
+  .para{
+    display: none;
+  }
+}
