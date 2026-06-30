@@ -7,10 +7,6 @@ An immersive, high-energy, dark-themed responsive landing page built purely with
 
 ---
 
-## 🚀 Live Demo
-*(Once you deploy using GitHub Pages or Vercel, replace this line with your actual link!)* 🔗 [View Live Deployment](https://madara-777-adi.github.io/goku/)
-
----
 
 ## ✨ Features
 
